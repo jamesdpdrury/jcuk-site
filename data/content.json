@@ -1,5 +1,58 @@
 [
   {
+    "id": 1796375717250,
+    "contentType": "video",
+    "title": "Calico Mine Ride",
+    "slug": "calico_mine_ride_ride_pov",
+    "youtubeId": "J_f2aJ-gNXU",
+    "published": "2026-12-07",
+    "featured": false,
+    "playlist": "Ride POV",
+    "episode": "",
+    "summary": "",
+    "thumbnail": "",
+    "type": [
+      "Theme Park",
+      "Ride POV"
+    ],
+    "brand": "",
+    "shipName": "",
+    "parkName": [
+      "Knott's Berry Farm"
+    ],
+    "hotelBrand": [],
+    "travelBrand": [],
+    "series": "",
+    "location": [],
+    "tags": []
+  },
+  {
+    "id": 1796375665381,
+    "contentType": "video",
+    "title": "Our Fun Day at Knott\u2019s Berry Farm",
+    "slug": "los-angeles-august-2026-part-4",
+    "youtubeId": "PIrRjNJog5Q",
+    "published": "2026-12-06",
+    "featured": true,
+    "playlist": "Los Angeles August 2026",
+    "episode": "4",
+    "summary": "Join us for a fun day at Knott\u2019s Berry Farm! After breakfast at IHOP, we rode Calico Mine Ride and Timber Mountain Log Ride twice, then took on Coast Rider, Knott\u2019s Bear-y Tales, Pony Express, Calico River Rapids, Calico Railway, Jaguar, Beagle Express Railroad and Sky Cabin.\n\nChris braved HangTime solo, and we finished the rides with the big one: GhostRider. We also explored the Knott\u2019s Scary Farm shop and wished we could visit the Halloween event!\n\nNext time, we\u2019re back at Disneyland for our last daytime visit before Oogie Boogie Bash.",
+    "thumbnail": "",
+    "type": [
+      "Theme Park"
+    ],
+    "brand": "",
+    "shipName": "",
+    "parkName": [
+      "Knott's Berry Farm"
+    ],
+    "hotelBrand": [],
+    "travelBrand": [],
+    "series": "",
+    "location": [],
+    "tags": []
+  },
+  {
     "id": 1795873731395,
     "contentType": "video",
     "title": "Peter Pan's Flight",
